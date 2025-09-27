@@ -1,0 +1,7 @@
+$path_to_output = (Get-Location).path + "\log_output.txt"
+
+while(true){
+	
+	$key_logs = $key_logs + $host.ui.RawUI.ReadKey
+	Write-Output $key_logs >> $path_to_output
+}
